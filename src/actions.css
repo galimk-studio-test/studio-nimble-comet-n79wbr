@@ -1,0 +1,4 @@
+.actions { display:flex; align-items:center; justify-content:center; gap:.5rem; }
+#reset { background:var(--brand-green); color:var(--color-primary-foreground); }
+#reset { color:var(--deep-blue); color:color-mix(in srgb,var(--deep-green) 55%,black); }
+#reset:hover { background:color-mix(in srgb,var(--brand-green) 82%,white); }

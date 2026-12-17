@@ -1,5 +1,4 @@
 import './styles.css';
-import './version-two.css';
 
 const output = document.querySelector('output');
 let count = 0n;
